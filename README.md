@@ -5,8 +5,8 @@
 <br/>
 
 [![](https://img.shields.io/badge/Rust-0d0d12?style=for-the-badge&logo=rust&logoColor=ff4fa3)](https://www.rust-lang.org)
-[![](https://img.shields.io/badge/Windows-0d0d12?style=for-the-badge&logo=windows11&logoColor=3dc8e6)]()
-[![](https://img.shields.io/badge/Linux-0d0d12?style=for-the-badge&logo=linux&logoColor=b04eff)]()
+<img src="https://img.shields.io/badge/Windows-0d0d12?style=for-the-badge&logo=windows11&logoColor=3dc8e6"/>
+<img src="https://img.shields.io/badge/Linux-0d0d12?style=for-the-badge&logo=linux&logoColor=b04eff"/>
 [![](https://img.shields.io/badge/clips.smokey.gripe-0d0d12?style=for-the-badge&logo=googlechrome&logoColor=ff4fa3)](https://clips.smokey.gripe)
 
 </div>
@@ -15,10 +15,7 @@
 
 <a href="https://github.com/Smokey-thc/ClipsFlow"><img src="assets/clipsflow.svg" width="100%" alt="ClipsFlow – lightweight game clip recorder for Windows"/></a>
 
-<p>
-<a href="https://github.com/Smokey-thc/Fanflow"><img src="assets/fanflow.svg" width="49.4%" alt="Fanflow – fan control for Linux"/></a>
-<a href="https://github.com/Smokey-thc/ConFlow"><img src="assets/conflow.svg" width="49.4%" alt="ConFlow – DualShock 4 to XInput for Windows"/></a>
-</p>
+<p><a href="https://github.com/Smokey-thc/Fanflow"><img src="assets/fanflow.svg" width="49%" alt="Fanflow – fan control for Linux"/></a>&nbsp;<a href="https://github.com/Smokey-thc/ConFlow"><img src="assets/conflow.svg" width="49%" alt="ConFlow – DualShock 4 to XInput for Windows"/></a></p>
 
 <br/>
 

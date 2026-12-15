@@ -1,52 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d0d12"/>
-      <stop offset="1" stop-color="#16121f"/>
-    </linearGradient>
-    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#b04eff"/>
-      <stop offset="0.5" stop-color="#ff4fa3"/>
-      <stop offset="1" stop-color="#3dc8e6"/>
-    </linearGradient>
-    <radialGradient id="g1"><stop offset="0" stop-color="#b04eff" stop-opacity=".55"/><stop offset="1" stop-color="#b04eff" stop-opacity="0"/></radialGradient>
-    <radialGradient id="g2"><stop offset="0" stop-color="#ff4fa3" stop-opacity=".45"/><stop offset="1" stop-color="#ff4fa3" stop-opacity="0"/></radialGradient>
-    <radialGradient id="g3"><stop offset="0" stop-color="#3dc8e6" stop-opacity=".35"/><stop offset="1" stop-color="#3dc8e6" stop-opacity="0"/></radialGradient>
-    <clipPath id="r"><rect width="900" height="260" rx="22"/></clipPath>
-    <style>
-      .t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
-      .sub{fill:#a6a6ac;font-size:19px}
-      .tag{fill:#ececee;font-size:13px;font-weight:600;letter-spacing:.5px}
-      .blink{animation:b 1.1s steps(1) infinite}
-      @keyframes b{50%{opacity:0}}
-      .float1{animation:f1 9s ease-in-out infinite}
-      .float2{animation:f2 11s ease-in-out infinite}
-      .float3{animation:f1 13s ease-in-out infinite reverse}
-      @keyframes f1{0%,100%{transform:translate(0,0)}50%{transform:translate(40px,18px)}}
-      @keyframes f2{0%,100%{transform:translate(0,0)}50%{transform:translate(-50px,-14px)}}
-    </style>
-  </defs>
-  <g clip-path="url(#r)">
-    <rect width="900" height="260" fill="url(#bg)"/>
-    <circle class="float1" cx="160" cy="40" r="190" fill="url(#g1)"/>
-    <circle class="float2" cx="760" cy="230" r="210" fill="url(#g2)"/>
-    <circle class="float3" cx="620" cy="10" r="140" fill="url(#g3)"/>
-    <g stroke="#ffffff" stroke-opacity=".04">
-      <path d="M0 52H900M0 104H900M0 156H900M0 208H900"/>
-      <path d="M90 0V260M180 0V260M270 0V260M360 0V260M450 0V260M540 0V260M630 0V260M720 0V260M810 0V260"/>
-    </g>
-    <rect x="1" y="1" width="898" height="258" rx="21" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
-  </g>
-  <g class="t" text-anchor="middle">
-    <text x="450" y="112" font-size="64" font-weight="800" fill="url(#txt)">Smokey</text>
-    <text class="sub" x="450" y="152">Rust developer · building Windows &amp; Linux tools<tspan class="blink" fill="#ff4fa3">_</tspan></text>
-    <g>
-      <rect x="258" y="182" width="118" height="30" rx="15" fill="#b04eff" fill-opacity=".18" stroke="#b04eff" stroke-opacity=".5"/>
-      <text class="tag" x="317" y="202">FAST</text>
-      <rect x="391" y="182" width="118" height="30" rx="15" fill="#ff4fa3" fill-opacity=".16" stroke="#ff4fa3" stroke-opacity=".5"/>
-      <text class="tag" x="450" y="202">CLEAN</text>
-      <rect x="524" y="182" width="118" height="30" rx="15" fill="#3dc8e6" fill-opacity=".14" stroke="#3dc8e6" stroke-opacity=".5"/>
-      <text class="tag" x="583" y="202">NO BLOAT</text>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+  <style>
+    .n{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:72px;font-weight:700;fill:#f0f0f0;letter-spacing:-2px}
+    .m{font-family:ui-monospace,'Cascadia Mono',Consolas,'SFMono-Regular',monospace;font-size:15px;fill:#7d8590}
+    .w{font-family:ui-monospace,'Cascadia Mono',Consolas,'SFMono-Regular',monospace;font-size:15px;fill:#f0f0f0}
+    .c{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+  </style>
+  <rect width="900" height="200" rx="10" fill="#0a0a0a"/>
+  <rect x=".5" y=".5" width="899" height="199" rx="9.5" fill="none" stroke="#262626"/>
+  <text class="n" x="48" y="112">smokey</text>
+  <rect class="c" x="306" y="62" width="6" height="52" fill="#f0f0f0"/>
+  <text class="m" x="50" y="154"><tspan class="w">rust</tspan>  /  windows + linux tools  /  small, fast, no bloat</text>
 </svg>

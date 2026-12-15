@@ -1,31 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="445" height="210" viewBox="0 0 445 210">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121218"/><stop offset="1" stop-color="#18141f"/></linearGradient>
-    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff4fa3"/><stop offset="1" stop-color="#ffb020"/></linearGradient>
-    <radialGradient id="gl"><stop offset="0" stop-color="#ff4fa3" stop-opacity=".35"/><stop offset="1" stop-color="#ff4fa3" stop-opacity="0"/></radialGradient>
-    <clipPath id="r"><rect width="445" height="210" rx="18"/></clipPath>
-    <style>
-      text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
-      .n{font-size:28px;font-weight:800;fill:#ececee}
-      .d{font-size:15px;fill:#a6a6ac}
-      .p{font-size:12px;font-weight:700;fill:#ececee;letter-spacing:.4px}
-      .chip{font-size:12.5px;font-weight:600;fill:#ececee}
-      .glow{animation:g 6s ease-in-out infinite}
-      @keyframes g{0%,100%{opacity:.6;transform:translate(0,0)}50%{opacity:1;transform:translate(-30px,10px)}}
-      .bar{animation:s 4s ease-in-out infinite alternate}
-      @keyframes s{from{opacity:.55}to{opacity:1}}
-    </style>
-  </defs>
-  <g clip-path="url(#r)">
-    <rect width="445" height="210" fill="url(#bg)"/>
-    <circle class="glow" cx="385" cy="20" r="170" fill="url(#gl)"/>
-    <rect class="bar" width="445" height="4" fill="url(#ac)"/>
-    <rect x=".5" y=".5" width="444" height="209" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
-  </g>
-  <g transform="translate(367,26)"><rect width="52" height="52" rx="14" fill="#ff4fa3" fill-opacity=".15" stroke="#ff4fa3" stroke-opacity=".5"/><path d="M14 22q0-4 4-4h16q4 0 4 4l2 10q1 5-3 5-2 0-4-3l-2-2H21l-2 2q-2 3-4 3-4 0-3-5Z" fill="none" stroke="#ff4fa3" stroke-width="2"/><circle cx="31" cy="25" r="1.8" fill="#ffb020"><animate attributeName="opacity" values="1;.3;1" dur="1.2s" repeatCount="indefinite"/></circle><path d="M18 25h6M21 22v6" stroke="#ffb020" stroke-width="2"/></g>
-  <text class="n" x="28" y="58">ConFlow</text>
-  <rect x="157" y="36" width="72" height="26" rx="13" fill="url(#ac)" fill-opacity=".9"/>
-  <text class="p" x="193.0" y="54" text-anchor="middle">WINDOWS</text>
-  <text class="d" x="28" y="100">PS4 DualShock 4 → XInput controller.</text><text class="d" x="28" y="122">No DS4Windows, no .NET, native GUI.</text>
-  <rect x="28" y="152" width="137" height="30" rx="15" fill="#ff4fa3" fill-opacity=".14" stroke="#ff4fa3" stroke-opacity=".45"/><text class="chip" x="96.5" y="172" text-anchor="middle">USB + Bluetooth</text><rect x="175" y="152" width="122" height="30" rx="15" fill="#ff4fa3" fill-opacity=".14" stroke="#ff4fa3" stroke-opacity=".45"/><text class="chip" x="236.0" y="172" text-anchor="middle">~1 ms polling</text><rect x="307" y="152" width="63" height="30" rx="15" fill="#ff4fa3" fill-opacity=".14" stroke="#ff4fa3" stroke-opacity=".45"/><text class="chip" x="338.5" y="172" text-anchor="middle">ViGEm</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="180" viewBox="0 0 445 180">
+  <style>
+    .n{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:26px;font-weight:700;fill:#f0f0f0;letter-spacing:-.5px}
+    .d{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:15px;fill:#9da5ae}
+    .m{font-family:ui-monospace,'Cascadia Mono',Consolas,'SFMono-Regular',monospace;font-size:13px;fill:#6e7681}
+    .a{font-family:ui-monospace,'Cascadia Mono',Consolas,'SFMono-Regular',monospace;font-size:15px;fill:#6e7681}
+  </style>
+  <rect width="445" height="180" rx="10" fill="#0a0a0a"/>
+  <rect x=".5" y=".5" width="444" height="179" rx="9.5" fill="none" stroke="#262626"/>
+  <circle cx="38" cy="47" r="5" fill="#f5a623"/>
+  <text class="n" x="54" y="56">ConFlow</text>
+  <text class="a" x="413" y="54" text-anchor="end">→</text>
+  <text class="d" x="32" y="96">DualShock 4 to XInput for Windows.</text><text class="d" x="32" y="120">No DS4Windows, no .NET runtime.</text>
+  <text class="m" x="32" y="154">rust  ·  windows  ·  usb / bluetooth</text>
 </svg>

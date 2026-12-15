@@ -1,8 +1,8 @@
-<img src="assets/header.svg" width="100%" alt="smokey – rust, windows + linux tools"/>
+<img src="assets/header-v2.svg" width="100%" alt="smokey – rust, windows + linux tools"/>
 
-<a href="https://github.com/Smokey-thc/ClipsFlow"><img src="assets/clipsflow.svg" width="100%" alt="ClipsFlow – game clip recorder for Windows"/></a>
+<a href="https://github.com/Smokey-thc/ClipsFlow"><img src="assets/clipsflow-v2.svg" width="100%" alt="ClipsFlow – game clip recorder for Windows"/></a>
 
-<p><a href="https://github.com/Smokey-thc/Fanflow"><img src="assets/fanflow.svg" width="49%" alt="Fanflow – fan control for Linux"/></a>&nbsp;<a href="https://github.com/Smokey-thc/ConFlow"><img src="assets/conflow.svg" width="49%" alt="ConFlow – DualShock 4 to XInput for Windows"/></a></p>
+<p><a href="https://github.com/Smokey-thc/Fanflow"><img src="assets/fanflow-v2.svg" width="49%" alt="Fanflow – fan control for Linux"/></a>&nbsp;<a href="https://github.com/Smokey-thc/ConFlow"><img src="assets/conflow-v2.svg" width="49%" alt="ConFlow – DualShock 4 to XInput for Windows"/></a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Smokey-thc/Smokey-thc/output/pacman-dark.svg"/>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+  <style>
+    .n{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:26px;font-weight:700;fill:#f0f0f0;letter-spacing:-.5px}
+    .d{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:15px;fill:#9da5ae}
+    .m{font-family:ui-monospace,'Cascadia Mono',Consolas,'SFMono-Regular',monospace;font-size:13px;fill:#6e7681}
+    .a{font-family:ui-monospace,'Cascadia Mono',Consolas,'SFMono-Regular',monospace;font-size:15px;fill:#6e7681}
+  </style>
+  <rect width="900" height="180" rx="10" fill="#0a0a0a"/>
+  <rect x=".5" y=".5" width="899" height="179" rx="9.5" fill="none" stroke="#262626"/>
+  <circle cx="38" cy="47" r="5" fill="#ff4f7b"/>
+  <text class="n" x="54" y="56">ClipsFlow</text>
+  <text class="a" x="868" y="54" text-anchor="end">→</text>
+  <text class="d" x="32" y="96">Game clip recorder for Windows. Keeps the last minutes in a replay buffer,</text><text class="d" x="32" y="120">press F8 and the clip is saved. Hardware encoding, own MP4 muxer, ~25 MB in the tray.</text>
+  <text class="m" x="32" y="154">rust  ·  windows  ·  nvenc / amf / quicksync  ·  clips.smokey.gripe</text>
+</svg>

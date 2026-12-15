@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+  <style>
+    .n{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:72px;font-weight:700;fill:#f0f0f0;letter-spacing:-2px}
+    .m{font-family:ui-monospace,'Cascadia Mono',Consolas,'SFMono-Regular',monospace;font-size:15px;fill:#7d8590}
+    .w{font-family:ui-monospace,'Cascadia Mono',Consolas,'SFMono-Regular',monospace;font-size:15px;fill:#f0f0f0}
+    .c{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+  </style>
+  <rect width="900" height="200" rx="10" fill="#0a0a0a"/>
+  <rect x=".5" y=".5" width="899" height="199" rx="9.5" fill="none" stroke="#262626"/>
+  <text class="n" x="48" y="112">smokey</text>
+  <rect class="c" x="306" y="62" width="6" height="52" fill="#f0f0f0"/>
+  <text class="m" x="50" y="154"><tspan class="w">rust</tspan>  /  windows + linux tools  /  small, fast, no bloat</text>
+</svg>
